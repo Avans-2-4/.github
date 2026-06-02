@@ -2,6 +2,8 @@
 
 View our documentation [here](https://avans-2-4.github.io/Documentatie-Avans-2-4/)!
 
+View our kanban board [here](https://github.com/orgs/Avans-2-4/projects/1)!
+
 <!--
 
 **Here are some ideas to get you started:**
